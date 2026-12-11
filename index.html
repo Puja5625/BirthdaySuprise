@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#190e25">
+<title>Happy Birthday, မိုးစက် ♡</title>
+<link rel="stylesheet" href="./assets/bootstrap.min.css">
+<link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<canvas id="sparkles" aria-hidden="true"></canvas>
+<header class="container top d-flex justify-content-between align-items-center">
+<a class="brand" href="#home">✦ <span>FOR My One And Only</span></a>
+<button id="music" class="pill" type="button" aria-pressed="false">♫ <span>Music off</span></button>
+</header>
+<main id="home" class="container">
+<section class="hero row align-items-center gx-lg-5">
+<div class="col-lg-6 hero-copy">
+<p class="eyebrow"><span></span> A LITTLE BIRTHDAY SURPRISE</p>
+<h1>Happy<br><em>Birthday,</em><br><strong>မွေးနေ့ရှင်လေးရေ</strong></h1>
+<p class="intro">ဒီနေ့က မိုးစက်ရဲ့နေ့။ မိုးစက် ပြုံးသွားစေချင်လို့ မွေးနေ့လက်ဆောင်လေး တစ်ခု လုပ်ထားတယ်။ ♡</p>
+<button id="open" class="glow" type="button">လက်ဆောင်ဖွင့်မယ် <span aria-hidden="true">↗</span></button>
+</div>
+<div class="col-lg-6">
+<div class="portrait">
+<span class="star one" aria-hidden="true">✧</span><span class="star two" aria-hidden="true">✦</span>
+<img src="./assets/moment-3.webp" alt="မိုးစက်ရဲ့ ပုံတူဓာတ်ပုံ" fetchpriority="high">
+<div class="portrait-caption">The birthday girl <span>♡</span></div>
+</div>
+</div>
+</section>
+<div id="gift" hidden>
+<section class="chapter" id="wish" aria-labelledby="wish-title">
+<div class="row align-items-center g-5">
+<div class="col-md-6 cake-side">
+<div class="cake" id="cake" aria-hidden="true"><i class="flame"></i><i class="candle"></i><i class="icing"></i><i class="sponge"></i><i class="plate"></i></div>
+</div>
+<div class="col-md-6">
+<p class="eyebrow">MAKE A WISH</p>
+<h2 tabindex="-1" id="wish-title">ဆုတောင်းလေး<br>တစ်ခု တောင်းလိုက်</h2>
+<p>မျက်လုံးလေးမှိတ်၊ ဆုတောင်းပြီးမှ ဖယောင်းတိုင် မီးမှုတ်နော်။</p>
+<button id="blow" type="button" class="glow">မီးမှုတ်မယ် <span aria-hidden="true">✦</span></button>
+<p id="wish-status" class="status" role="status"></p>
+</div>
+</div>
+</section>
+<section class="chapter memories" aria-labelledby="memory-title">
+<p class="eyebrow">THE PHOTO ALBUM</p><h2 id="memory-title">မိုးစက်ရဲ့ ပုံလေးတွေ</h2>
+<div class="row g-3 g-md-4 mt-2">
+<div class="col-4"><button class="photo" data-photo="3" type="button" aria-label="မိုးစက်ရဲ့ ပုံတူဓာတ်ပုံကို အကျယ်ကြည့်ရန်"><img src="./assets/mz1.jpg" alt="မိုးစက်ရဲ့ ပုံတူဓာတ်ပုံ" loading="lazy"></button></div>
+<div class="col-4"><button class="photo" data-photo="1" type="button" aria-label="ကြောင်လေးနဲ့ ဓာတ်ပုံကို အကျယ်ကြည့်ရန်"><img src="./assets/moment-1.webp" alt="မိုးစက်နဲ့ ကြောင်လေး" loading="lazy"></button></div>
+<div class="col-4"><button class="photo" data-photo="2" type="button" aria-label="ခေါင်းအုံးလေးနဲ့ ဓာတ်ပုံကို အကျယ်ကြည့်ရန်"><img src="./assets/moment-2.webp" alt="လည်ပင်းခေါင်းအုံးလေးနဲ့ မိုးစက်" loading="lazy"></button></div>
+</div>
+<div class="row g-3 g-md-4 mt-2">
+<div class="col-4"><button class="photo" data-photo="3" type="button" aria-label="မိုးစက်ရဲ့ ပုံတူဓာတ်ပုံကို အကျယ်ကြည့်ရန်"><img src="./assets/image.png" alt="မိုးစက်ရဲ့ ပုံတူဓာတ်ပုံ" loading="lazy"></button></div>
+<div class="col-4"><button class="photo" data-photo="1" type="button" aria-label="ကြောင်လေးနဲ့ ဓာတ်ပုံကို အကျယ်ကြည့်ရန်"><img src="./assets/mz.jpg" alt="မိုးစက်နဲ့ သူမ၏မမ" loading="lazy"></button></div>
+<div class="col-4"><button class="photo" data-photo="2" type="button" aria-label="ခေါင်းအုံးလေးနဲ့ ဓာတ်ပုံကို အကျယ်ကြည့်ရန်"><img src="./assets/mz2.jpg" alt="မိုးစက်ရဲ့ ပုံတူဓာတ်ပုံ" loading="lazy"></button></div>
+</div>
+</section>
+<section class="chapter letter" aria-labelledby="letter-title">
+<p class="eyebrow">A LETTER FOR YOU</p><h2 id="letter-title">တန်ဖိုးထားရတဲ့ ကောင်မလေးရေ၊</h2>
+<p>မိုးစက်အနားမှာ အခုလို နေခွင့်ရတာကို တကယ် ပျော်တယ်။ ရယ်လိုက်ရတဲ့ နေ့တွေရော၊ စိတ်ထဲရှိတာတွေ ပြောလို့ရတဲ့ အချိန်တွေအတွက်ပါ ကျေးဇူးတင်တယ်။</p>
+<p>မွေးနေ့ကစလို့ ကိုယ်ချစ်တဲ့သူတွေနဲ့ အချိန်ပိုကုန်ဆုံးရပါစေ။ စိတ်ကူးထားတဲ့ အရာလေးတွေ တစ်ခုပြီးတစ်ခု ဖြစ်လာပါစေ။ ကိုယ့်ကိုယ်ကိုယ်လည်း အများကြီး ဂရုစိုက်နိုင်ပါစေ။</p>
+<p class="sign">Happy birthday, My One & Only ♡</p>
+</section>
+<section class="chapter secret text-center" aria-labelledby="secret-title">
+<p class="eyebrow">ONE LAST SURPRISE</p><h2 id="secret-title">လျှို့ဝှက်စာ</h2>
+<p>စာကားဝှက်ကို ဖြေပြီး စာလေးကို ဖွင့်ကြည့်ပါ။</p>
+<p class="cipher"><code>UDLQ</code> <span>−3</span></p>
+<details><summary>သဲလွန်စ ကြည့်မယ်</summary><p>အက္ခရာတစ်လုံးစီကို အင်္ဂလိပ်အက္ခရာစဉ်မှာ သုံးနေရာ နောက်ပြန်ဆုတ်ကြည့်ပါ။ U က R ဖြစ်ပြီး D က A ဖြစ်သွားတယ်။</p><p>နောက်ထပ် သဲလွန်စ ♡ အဖြေက မိုးစက်နာမည်နဲ့ လိုက်ဖက်တဲ့ ရာသီဥတုစကားလုံးပါ။</p></details>
+<form id="decode" class="decode">
+<label class="visually-hidden" for="code">စာဝှက်အဖြေ</label>
+<input id="code" placeholder="စာဝှက်အဖြေ" autocomplete="off" autocapitalize="none" spellcheck="ture" maxlength="20" required>
+<button class="glow" type="submit">ဖွင့်မယ် ♡</button>
+</form>
+<p id="decode-status" class="status" role="status"></p>
+<div id="message" class="message" hidden tabindex="-1"></div>
+</section>
+<footer class="text-center">Made for U <span>♡</span></footer>
+</div>
+</main>
+<dialog id="viewer" aria-label="ဓာတ်ပုံအကျယ်">
+<form method="dialog"><button class="pill close-photo" aria-label="ဓာတ်ပုံပိတ်ရန်">✕</button></form>
+<img alt="" id="large-photo">
+</dialog>
+<audio id="song" loop preload="metadata" src="./assets/birthday-surprise.mp3"></audio>
+</body>
+</html>

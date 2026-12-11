@@ -1,0 +1,66 @@
+@font-face{font-family:"Birthday Myanmar";src:url("./assets/NotoSansMyanmar-Regular.ttf") format("truetype");font-weight:100 500;font-display:swap}
+@font-face{font-family:"Birthday Myanmar";src:url("./assets/NotoSansMyanmar-Bold.ttf") format("truetype");font-weight:600 900;font-display:swap}
+:root{color-scheme:dark;--ink:#fff1ed;--muted:#e5c5d1;--rose:#ffa9c5;--edge:#fbbbd742}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 82% 12%,#653257 0,transparent 40rem),radial-gradient(ellipse at 9% 28%,#44203e 0,transparent 36rem),#190e25;font-family:system-ui,"Birthday Myanmar","Myanmar Text","Noto Sans Myanmar",sans-serif;line-height:1.85}
+#sparkles{position:fixed;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+.top,main.container{max-width:1120px}
+.top{padding-block:1.25rem;border-bottom:1px solid var(--edge)}
+.brand{color:var(--rose);text-decoration:none;letter-spacing:.19em;font-size:.76rem;font-weight:700}
+.brand span{color:var(--ink)}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ffe0a4;outline-offset:4px}
+.pill,.glow{border-radius:100px;font-weight:650;padding:.48rem 1rem}
+.pill{background:#24132c;color:var(--ink);border:1px solid var(--edge);font-size:.85rem}
+.glow{background:linear-gradient(110deg,#ffd0d9,#ff9abd);color:#361426;border:0;padding:.8rem 1.3rem;box-shadow:0 9px 40px #ff8bb642}
+.glow:hover{background:#ffe0e8}
+.glow span{margin-inline-start:.55rem}
+.hero{min-height:calc(100svh - 77px);padding-block:clamp(2.4rem,6vw,5rem);row-gap:2.5rem}
+.eyebrow{color:var(--rose);font-size:.76rem;font-weight:750;letter-spacing:.22em;margin-bottom:1rem}
+.eyebrow span{display:inline-block;width:1.7rem;height:1px;background:var(--rose);vertical-align:middle;margin-right:.5rem}
+h1{font:normal clamp(3.9rem,8.8vw,8rem)/.88 Georgia,serif;letter-spacing:-.065em;margin:0}
+h1 em{color:var(--rose);font-weight:400}
+h1 strong{display:inline-block;font:650 clamp(2rem,4.6vw,4.4rem)/1.55 system-ui,"Birthday Myanmar","Myanmar Text","Noto Sans Myanmar",sans-serif;letter-spacing:0;margin-top:.25em}
+.intro{max-width:28rem;color:var(--muted);margin-block:1.1rem 1.45rem}
+.portrait{position:relative;max-width:440px;margin:auto;border:1px solid #ffc4daa6;border-radius:49% 49% 1.3rem 1.3rem/39% 39% 1.3rem 1.3rem;padding:.6rem;box-shadow:0 20px 100px #fe80bc27;isolation:isolate}
+.portrait img{display:block;width:100%;aspect-ratio: .82;object-fit:cover;object-position:center 61%;border-radius:inherit}
+.portrait-caption{position:absolute;inset:auto .65rem .6rem;padding:2.5rem 1rem .65rem;border-radius:0 0 .85rem .85rem;background:linear-gradient(transparent,#220f23e8);font:italic 1.45rem Georgia,serif}
+.portrait-caption span{float:right;color:var(--rose)}
+.star{position:absolute;z-index:1;color:#ffdbdf;font-size:3rem;text-shadow:0 0 24px #ffa4d4;animation:twinkle 3s ease-in-out infinite alternate}
+.one{top:12%;right:2%}.two{bottom:13%;left:-.35em;font-size:2rem;animation-delay:1s}
+@keyframes twinkle{to{opacity:.45;transform:scale(.82) rotate(12deg)}}
+.chapter{margin:1rem auto 2.25rem;padding:clamp(1.35rem,5vw,4rem);background:#2b1835d9;border:1px solid var(--edge);border-radius:1.55rem}
+.chapter h2{font-size:clamp(1.55rem,4vw,2.8rem);line-height:1.6;margin-bottom:.75rem}
+.chapter p:not(.eyebrow){color:var(--muted)}
+.cake-side{display:grid;place-items:center}
+.cake{position:relative;width:210px;height:170px;isolation:isolate}
+.cake i{position:absolute;display:block;left:50%;translate:-50% 0}
+.plate{bottom:5px;width:205px;height:16px;border-radius:50%;background:#b67ea6;z-index:-1}
+.sponge{bottom:17px;width:176px;height:57px;border-radius:10px 10px 20px 20px;background:linear-gradient(#e987ab 0 38%,#ffe1e2 39% 52%,#d16697 53%)}
+.icing{bottom:62px;width:178px;height:26px;border-radius:50%;background:#ffbdd2;z-index:1}
+.candle{bottom:80px;width:13px;height:39px;border-radius:4px;background:repeating-linear-gradient(145deg,#fff0bd 0 6px,#ad71bd 6px 12px)}
+.flame{bottom:123px;width:16px;height:26px;border-radius:80% 30% 60% 60%;background:#fff0a2;box-shadow:0 0 38px 12px #ffad53a0;animation:twinkle .5s infinite alternate}
+.out .flame{display:none}
+.photo{display:block;padding:0;width:100%;border:1px solid var(--edge);background:#1c1025;border-radius:.85rem;overflow:hidden}
+.photo img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .25s}
+.photo:hover img{transform:scale(1.055)}
+.letter{max-width:770px;background:linear-gradient(135deg,#45253d,#2b1835)}
+.sign{font:italic 1.4rem Georgia,serif;margin-top:2rem}
+.secret details{max-width:33rem;margin:0 auto 1.25rem}
+.secret summary{color:var(--rose);cursor:pointer}
+.cipher{font:1.5rem ui-monospace,monospace;letter-spacing:.20em}
+.cipher code{color:var(--rose)}
+.cipher span{font-size:1rem;letter-spacing:0}
+.decode{display:flex;gap:.65rem;justify-content:center;flex-wrap:wrap}
+.decode input{border:1px solid var(--edge);border-radius:100px;background:#170d20;color:var(--ink);padding:.65rem 1rem;width:min(100%,16rem)}
+.status{margin:.8rem 0 0}
+.message{padding:1.2rem;border:1px solid var(--edge);border-radius:1rem;margin:1rem auto 0;max-width:33rem;background:#49263e}
+footer{padding:1rem 0 2.4rem;color:var(--muted)}
+footer span{color:var(--rose)}
+dialog{padding:.65rem;background:#27172f;border:1px solid var(--edge);border-radius:1rem;overflow:visible;max-width:90vw}
+dialog::backdrop{background:#130a1aeb}
+dialog img{display:block;max-width:100%;max-height:82vh;border-radius:.6rem}
+.close-photo{position:absolute;right:-.6rem;top:-.6rem}
+@media(max-width:991px){.hero{min-height:auto}.portrait{width:min(89%,390px)}.hero-copy{text-align:center}.intro{margin-inline:auto}}
+@media(max-width:420px){.hero{row-gap:1.8rem}.top,main.container{padding-inline:1rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
